@@ -1,0 +1,83 @@
+/* .search{
+    margin: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.search > input{
+    padding: 10px;
+    margin-right: 10px;
+    border-radius: 6px;
+    width: 300px;
+    border: 3px solid orange;
+    outline: none;
+    
+    
+}
+
+.search > button{
+    width: 100px;
+    border: none;
+    border-radius: 6px;
+    text-emphasis: none;
+    font-weight: bold;
+    background-color: orange;
+    margin-right: 10px;
+    
+}
+
+.cards{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+} */
+
+.search {
+    margin: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.search > input {
+    padding: 10px;
+    margin-right: 10px;
+    border-radius: 6px;
+    width: 300px;
+    border: 3px solid orange;
+    outline: none;
+}
+
+.search > button {
+    width: 100px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    background-color: orange;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* ✅ Remove underline and fix link styles inside restaurant cards */
+.res-card-link {
+    text-decoration: none !important;
+    color: inherit !important;
+    display: block;
+}
+
+/* Prevents underline and color change */
+.res-card-link:hover,
+.res-card-link:visited,
+.res-card-link:active {
+    text-decoration: none !important;
+    color: black !important;
+}
+
+
+

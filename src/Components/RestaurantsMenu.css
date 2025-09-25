@@ -1,0 +1,19 @@
+.res-menu-header{
+    border: 0px solid black;
+    margin:40px auto 10px auto;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    width:600px;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 5px 5px 10px #aaaaaa;
+}
+
+.res-name{
+    color: #03045e;
+}
+
+.menu-cuisines{
+    color: #ff6d00;
+}

@@ -1,0 +1,48 @@
+
+*{
+    background-color: white;
+}
+.menu-item-card {
+    width: 600px;
+    display: flex;
+    flex-direction: row;
+    /* justify-content: flex-start;   */
+    justify-content: space-between;
+    padding: 20px;
+    align-items: center;
+    margin: 20px auto 10px auto;
+    max-width: 650px;
+    gap: 20px; 
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    border-radius: 20px;
+}
+
+
+.menu-item-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.menu-item-image {
+    width: 150px;
+    height: 150px;
+    background-size: contain;
+    border-radius: 10px;
+    flex-shrink: 0;  
+}
+
+.menu-des {
+    flex-grow: 1;  
+    max-width: 380px;  
+    word-wrap: break-word;  
+    overflow: hidden; 
+}
+
+/* ✅ Styling for the horizontal line */
+.menu-divider {
+    width: 100%;
+    max-width: 650px;
+    margin: 10px auto;
+    border: none;
+    border-top: 1px solid #d3d3d3; /* Light grey line */
+}
